@@ -1,0 +1,33 @@
+{
+  "id": "apify",
+  "name": "Apify",
+  "description": "Apify's API for the web-scraping & automation platform: search a store of 5,000+ ready-made Actors, run them synchronously or asynchronously to scrape websites (Instagram, Google Maps, search results, e-commerce, and more), poll runs, and fetch results from datasets and key-value stores.",
+  "website": "https://apify.com",
+  "docsUrl": "https://docs.apify.com/api/v2",
+  "categories": ["Web Scraping", "Data Extraction", "Browser Automation"],
+  "tags": ["web-scraping", "apify", "actors", "crawler", "automation", "datasets", "data-extraction", "rag", "agents"],
+  "auth": "Bearer token (Authorization header) or ?token= query param. Tokens start with 'apify_api_'. Get one at https://console.apify.com/settings/integrations.",
+  "pricing": "Usage-based: billed per compute unit (CU) plus per-Actor rental / pay-per-result on Store Actors. Free monthly platform credits; paid plans (Starter/Scale/Business).",
+  "docs": { "api": true, "mcp": true, "skill": true },
+  "mcpTools": [
+    "apify_search_actors",
+    "apify_get_actor",
+    "apify_run_actor",
+    "apify_start_actor",
+    "apify_get_run",
+    "apify_get_dataset_items",
+    "apify_list_runs",
+    "apify_request"
+  ],
+  "envVars": ["APIFY_API_KEY"],
+  "featured_files": [
+    "api-docs/README.md",
+    "api-docs/02-api-reference/04-run-sync.md",
+    "api-docs/02-api-reference/01-store-search.md",
+    "mcp/README.md",
+    "mcp/docs/03-tools-reference.md",
+    "skill/SKILL.md"
+  ],
+  "fetch_base_url": "https://www.agentilab.ai/fetch/apify",
+  "logo": "/logos/providers/apify.png"
+}

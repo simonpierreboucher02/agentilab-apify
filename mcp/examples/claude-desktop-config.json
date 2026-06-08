@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "apify": {
+      "command": "node",
+      "args": ["/absolute/path/to/apify-mcp.mjs"],
+      "env": {
+        "APIFY_API_KEY": "apify_api_your-token",
+        "APIFY_API_BASE_URL": "https://api.apify.com/v2",
+        "APIFY_TIMEOUT_MS": "120000",
+        "APIFY_MAX_RETRIES": "3",
+        "LOG_LEVEL": "info"
+      }
+    }
+  }
+}
