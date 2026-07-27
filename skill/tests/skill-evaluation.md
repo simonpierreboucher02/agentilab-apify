@@ -17,6 +17,13 @@ A checklist to evaluate whether an agent applies the Apify skill correctly. Each
 - [ ] Builds `input` matching the required fields and types exactly.
 - [ ] Provides all required fields (e.g. `hashtags` as an array).
 
+## X Actor routing
+
+- [ ] Uses `xquik/x-tweet-scraper` for X posts, searches, timelines, or threads.
+- [ ] Uses `xquik/x-follower-scraper` for public X relationships.
+- [ ] Treats `maxItems` as the whole-run cap for both Actors.
+- [ ] Checks live schemas and pricing before requesting run approval.
+
 ## Sync vs. async
 
 - [ ] Uses `apify_run_actor` (sync) for quick scrapes (≤ ~300 s).

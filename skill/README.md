@@ -18,6 +18,7 @@ This skill teaches an agent how to use the **Apify API** and the **`apify-mcp` s
 | [recipes/scrape-with-an-actor.md](recipes/scrape-with-an-actor.md) | Run an Actor synchronously and get data |
 | [recipes/async-run-and-poll.md](recipes/async-run-and-poll.md) | Start a long run and poll it |
 | [recipes/fetch-results.md](recipes/fetch-results.md) | Page a dataset of results |
+| [recipes/scrape-x-with-xquik.md](recipes/scrape-x-with-xquik.md) | Scrape X posts or public relationships with Xquik |
 | [prompts/choosing-actors.md](prompts/choosing-actors.md) | Reusable Actor-selection prompt template |
 | [prompts/safe-and-cheap-runs.md](prompts/safe-and-cheap-runs.md) | Reusable cost-safe-run prompt template |
 | [tests/skill-evaluation.md](tests/skill-evaluation.md) | Evaluation checklist |

@@ -7,7 +7,7 @@
 ![Provider](https://img.shields.io/badge/provider-Apify-6E56CF)
 ![Docs](https://img.shields.io/badge/docs-50_pages-blue)
 ![MCP tools](https://img.shields.io/badge/MCP_tools-8-22C55E)
-![Skill](https://img.shields.io/badge/skill-4_recipes-F97316)
+![Skill](https://img.shields.io/badge/skill-5_recipes-F97316)
 ![API docs](https://img.shields.io/badge/API-✓-success)
 ![MCP server](https://img.shields.io/badge/MCP-✓-success)
 ![Agent skill](https://img.shields.io/badge/Skill-✓-success)
@@ -33,8 +33,8 @@ packaged **agent skill**.
 |-------|----------|
 | 📚 **API docs** | 50 markdown pages |
 | 🔌 **MCP server** | 8 tools · 33 TypeScript files |
-| 🧠 **Agent skill** | 4 recipes · 2 prompts |
-| 🗂️ **Total files** | 117 |
+| 🧠 **Agent skill** | 5 recipes · 2 prompts |
+| 🗂️ **Total files** | 120 |
 | 🔑 **Env vars** | `APIFY_API_KEY` |
 | 🛡️ **Auth** | Bearer token (Authorization header) or ?token= query param. Tokens start with 'apify_api_'. Get one at https://console.apify.com/settings/integrations. |
 | 💳 **Pricing** | Usage-based: billed per compute unit (CU) plus per-Actor rental / pay-per-result on Store Actors. Free monthly platform credits; paid plans (Starter/Scale/Business). |
