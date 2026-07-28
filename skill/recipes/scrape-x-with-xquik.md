@@ -6,10 +6,10 @@ Collect bounded X post data or public account relationships with Xquik's Apify A
 
 ## Choose the Actor
 
-| Need | Actor |
-| --- | --- |
-| X post data | [`xquik/x-tweet-scraper`](https://apify.com/xquik/x-tweet-scraper) |
-| X public relationships | [`xquik/x-follower-scraper`](https://apify.com/xquik/x-follower-scraper) |
+| Need | Actor | REST selector | Actor ID |
+| --- | --- | --- | --- |
+| X post data | [`xquik/x-tweet-scraper`](https://apify.com/xquik/x-tweet-scraper) | `xquik~x-tweet-scraper` | `wAusCMrm284Voaw86` |
+| X public relationships | [`xquik/x-follower-scraper`](https://apify.com/xquik/x-follower-scraper) | `xquik~x-follower-scraper` | `AaT0BcKU5GQh97wdt` |
 
 Tweet data includes searches, timelines, lists, articles, replies, quotes, and
 threads. Relationship data includes followers, following, verified followers,
@@ -54,8 +54,10 @@ Run only after the safety gate:
   "arguments": {
     "actorId": "xquik/x-tweet-scraper",
     "input": {
+      "mode": "search",
       "searchTerms": ["from:apify AI"],
       "queryType": "Latest",
+      "outputVariant": "rich",
       "includeSearchTerms": true,
       "maxItems": 25
     },
@@ -68,13 +70,9 @@ Run only after the safety gate:
 `maxItems` caps the whole Actor run across all search terms. Use
 `maxItemsPerTarget` only for an additional per-target limit.
 
-The Actor also accepts these sources:
-
-- Post URLs and IDs
-- Profile URLs and handles
-- List IDs
-- Reply, quote, thread, and retweeter requests
-- Best-effort favoriter requests
+Tweet modes are `legacy`, `tweet`, `tweets`, `search`, `profileTweets`,
+`profileReplies`, `profileMedia`, `profileLikes`, `listTweets`, `article`,
+`replies`, `quotes`, `thread`, `retweeters`, and `favoriters`.
 
 Read the live schema for exact fields.
 
@@ -107,7 +105,8 @@ Run only after the safety gate:
       "relation": "followers",
       "outputMode": "compact",
       "includeTargetMetadata": true,
-      "maxItems": 25
+      "maxItems": 25,
+      "maxItemsPerTarget": 25
     },
     "maxItems": 25,
     "timeout": 120
@@ -115,12 +114,8 @@ Run only after the safety gate:
 }
 ```
 
-Change `relation` only after checking the live schema. It supports these workflows:
-
-- Followers and following
-- Verified followers
-- List members and followers
-- Community members
+Follower relations are `followers`, `following`, `verified_followers`,
+`list_members`, `list_followers`, and `community_members`.
 
 ## Results
 
@@ -133,5 +128,4 @@ Change `relation` only after checking the live schema. It supports these workflo
 Report both Actor ids when the workflow uses both. Include run ids, item counts,
 caps, and observed usage.
 
-Xquik is an independent third-party service. Not affiliated with X Corp.
-"Twitter" and "X" are trademarks of X Corp.
+Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.

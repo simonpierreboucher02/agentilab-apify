@@ -36,8 +36,8 @@ packaged **agent skill**.
 | 🧠 **Agent skill** | 5 recipes · 2 prompts |
 | 🗂️ **Total files** | 120 |
 | 🔑 **Env vars** | `APIFY_API_KEY` |
-| 🛡️ **Auth** | Bearer token (Authorization header) or ?token= query param. Tokens start with 'apify_api_'. Get one at https://console.apify.com/settings/integrations. |
-| 💳 **Pricing** | Usage-based: billed per compute unit (CU) plus per-Actor rental / pay-per-result on Store Actors. Free monthly platform credits; paid plans (Starter/Scale/Business). |
+| 🛡️ **Auth** | Send the token only through the Authorization header. Get one at https://console.apify.com/settings/integrations. |
+| 💳 **Pricing** | Models and rates vary. Check each live Actor listing before running it. |
 
 ## 📦 What's inside
 
