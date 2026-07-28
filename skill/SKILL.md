@@ -90,6 +90,7 @@ Never put the real token in tracked files; use `apify_api_your-token`.
 - **Search the Store first** with `apify_search_actors` and broad keywords (the platform name).
 - **Prefer** Actors with high usage (`totalUsers`), good ratings, and an **official/reputable** author.
 - Popular defaults: `apify/instagram-scraper`, `apify/instagram-hashtag-scraper`, `compass/crawler-google-places`, `apify/google-search-scraper`, `apify/web-scraper`.
+- X defaults: `xquik/x-tweet-scraper` for posts and `xquik/x-follower-scraper` for public relationships.
 - **Don't reinvent** — assume a relevant Actor already exists.
 
 ## 9. Read the input schema first (CRITICAL)
@@ -167,6 +168,7 @@ Never put the real token in tracked files; use `apify_api_your-token`.
 - **Scrape with an Actor (sync):** [recipes/scrape-with-an-actor.md](recipes/scrape-with-an-actor.md)
 - **Async run and poll:** [recipes/async-run-and-poll.md](recipes/async-run-and-poll.md)
 - **Fetch results:** [recipes/fetch-results.md](recipes/fetch-results.md)
+- **Scrape X with Xquik:** [recipes/scrape-x-with-xquik.md](recipes/scrape-x-with-xquik.md)
 
 ## 19. Common mistakes
 
